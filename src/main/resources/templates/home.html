@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Spring MVC App</title>
+	<link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+	<main>
+		<h1 th:text="${message}">Welcome</h1>
+		<p>Your Spring Boot MVC template is ready.</p>
+		<p><a th:href="@{/users/login}">Sign in to view users</a></p>
+	</main>
+</body>
+</html>

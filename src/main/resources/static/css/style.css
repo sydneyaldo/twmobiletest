@@ -1,0 +1,59 @@
+body {
+	font-family: system-ui, sans-serif;
+	margin: 0;
+	padding: 2rem;
+	background: #f5f5f5;
+	color: #222;
+}
+
+main {
+	max-width: 40rem;
+	margin: 0 auto;
+	padding: 2rem;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+	margin-top: 0;
+}
+
+label {
+	display: block;
+	margin-bottom: 0.25rem;
+	font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"] {
+	width: 100%;
+	max-width: 20rem;
+	padding: 0.5rem;
+	margin-bottom: 0.5rem;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+button {
+	padding: 0.5rem 1rem;
+	border: none;
+	border-radius: 4px;
+	background: #2563eb;
+	color: #fff;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #1d4ed8;
+}
+
+.error {
+	color: #b91c1c;
+	margin-bottom: 1rem;
+}
+
+.message {
+	color: #15803d;
+	margin-bottom: 1rem;
+}
